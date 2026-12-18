@@ -2,7 +2,9 @@
 Upgrade from 2.2
 ****************
 
-When installing the 2.3 (or newer) version of LSC, you should take care about these notes:
+When installing the 2.3 (or newer) version of LSC, you should take care about these notes.
+
+You can also upgrade your lsc.xml files from 2.2 to 2.3 using the upgrade script: https://github.com/lsc-project/lsc/tree/master/upgrade-scripts
 
 Upgrade version in lsc.xml
 ==========================
